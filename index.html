@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Help | Secure & Swift Dashboard</title>
+    <meta name="description"
+        content="A highly modern, premium Emergency Help Dashboard with Bento Grid and Claymorphism design. Built for speed and reliability.">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-mode">
+    <!-- Animated Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon"><i class="fas fa-shield-heart"></i></span>
+            <h1>SafeGuard<span>Help</span></h1>
+        </div>
+        <div class="controls">
+            <button id="theme-toggle" class="theme-btn" title="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button id="voice-toggle" class="voice-btn" title="Enable/Disable Voice Feedback">
+                <i class="fas fa-volume-up"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <!-- Cinematic Hero Section -->
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>National Emergency Helpline</h2>
+                    <p>Swift response. Secure assistance. 24x7 across India.</p>
+                </div>
+                <!-- Primary Emergency Trigger -->
+                <a href="tel:112" class="emergency-trigger" id="emergency-btn">
+                    <div class="pulse-ring"></div>
+                    <div class="btn-inner">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>🚨 National Emergency (112)</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Bento Grid Section -->
+        <section class="bento-grid">
+            <!-- 1. Police & Law Enforcement -->
+            <div class="card police-card highlight" data-service="Police and Law Enforcement">
+                <div class="card-image">
+                    <img src="police_hero_png_1775464106299.png" alt="Police Service">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Official Registry</div>
+                </div>
+                <div class="card-content">
+                    <h3>Police & Law Enforcement</h3>
+                    <p>Immediate danger, theft, assault, or safety issues.</p>
+                    <ul class="helpline-list">
+                        <li><span>Police Control Room</span> <a href="tel:100" class="call-btn-small">100</a></li>
+                        <li><span>Women Helpline</span> <a href="tel:1091" class="call-btn-small">1091</a></li>
+                        <li><span>Missing Persons</span> <a href="tel:1094" class="call-btn-small">1094</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2. Medical & Health -->
+            <div class="card ambulance-card tall" data-service="Medical and Health Services">
+                <div class="card-image">
+                    <img src="medical_hero_png_1775464127855.png" alt="Medical Health">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Verified Health</div>
+                </div>
+                <div class="card-content">
+                    <h3>Medical & Health</h3>
+                    <p>Emergency medical services and health queries.</p>
+                    <p>Helps people take timely action during emergencies, such as accidents, sudden illnesses, or
+                        severe health conditions, before reaching a hospital</p>
+                    <ul class="helpline-list">
+                        <li><span>Ambulance</span> <a href="tel:108" class="call-btn-small">108</a></li>
+                        <li><span>National Health</span> <a href="tel:1075" class="call-btn-small">1075</a></li>
+                        <li><span>Mental Health</span> <a href="tel:14417" class="call-btn-small">14417</a></li>
+                        <li><span>AIDS Helpline</span> <a href="tel:1097" class="call-btn-small">1097</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3. Fire & Rescue -->
+            <div class="card fire-card" data-service="Fire and Rescue">
+                <div class="card-image">
+                    <img src="fire_hero_png_1775464148465.png" alt="Fire Rescue">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Response Force</div>
+                </div>
+                <div class="card-content">
+                    <h3>Fire & Rescue</h3>
+                    <p>Fire accidents and rescue operations.</p>
+                    <div class="card-actions">
+                        <span class="number">101</span>
+                        <a href="tel:101" class="call-btn">Call Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Cyber Crime -->
+            <div class="card cyber-card highlight" data-service="Cyber Crime and Financial Fraud">
+                <div class="card-image">
+                    <img src="cyber_hero_png_1775464224314.png" alt="Cyber Security">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Secure Network</div>
+                </div>
+                <div class="card-content">
+                    <h3>Cyber & Financial Help</h3>
+                    <p>Report online scams, bank fraud, and UPI issues.</p>
+                    <ul class="helpline-list">
+                        <li><span>Cyber Fraud</span> <a href="tel:1930" class="call-btn-small">1930</a></li>
+                        <li><span>Digital Payments</span> <a href="tel:14444" class="call-btn-small">14444</a></li>
+                        <li><span>Cyber Support</span> <a href="tel:155260" class="call-btn-small">155260</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5. Child Protection -->
+            <div class="card child-card" data-service="Child Protection">
+                <div class="card-image">
+                    <img src="child_hero_png_1775464245717.png" alt="Child Helpline">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Child Care</div>
+                </div>
+                <div class="card-content">
+                    <h3>Child Helpline</h3>
+                    <p>Abuse, child labour, or missing children protection.</p>
+                    <p>The helpline ensures safety, protection, and care for every child in need.</p>
+                    <div class="card-actions">
+                        <span class="number">1098</span>
+                        <a href="tel:1098" class="call-btn">Call Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Transport & Accident -->
+            <div class="card road-card" data-service="Transport and Accident Services">
+                <div class="card-image">
+                    <img src="Truck-Accident-scaled.jpg" alt="Transport & Accident">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Traffic Safety</div>
+                </div>
+                <div class="card-content">
+                    <h3>Transport & Accident</h3>
+                    <p>Highway, Traffic, Railway or Air emergencies.</p>
+                    <ul class="helpline-list">
+                        <li><span>Highway Help</span> <a href="tel:1033" class="call-btn-small">1033</a></li>
+                        <li><span>Traffic Help</span> <a href="tel:1073" class="call-btn-small">1073</a></li>
+                        <li><span>Rail Accident</span> <a href="tel:1072" class="call-btn-small">1072</a></li>
+                        <li><span>Air Accident</span> <a href="tel:1071" class="call-btn-small">1071</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 7. Disaster Management -->
+            <div class="card disaster-card" data-service="Disaster Management">
+                <div class="card-image">
+                    <img src="national-disaster.avif" alt="Disaster Management">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> NDRF Force</div>
+                </div>
+                <div class="card-content">
+                    <h3>Disaster (NDRF)</h3>
+                    <p>Flood, earthquake rescue & state/district control rooms.</p>
+                    <ul class="helpline-list">
+                        <li><span>State Control</span> <a href="tel:1070" class="call-btn-small">1070</a></li>
+                        <li><span>District Control</span> <a href="tel:1077" class="call-btn-small">1077</a></li>
+                        <li><span>NDRF</span> <a href="tel:011-24363260" class="call-btn-small">011-24363260</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 8. Government Services -->
+            <div class="card gov-card" data-service="Government and Public Services">
+                <div class="card-image">
+                    <img src="public.jpeg" alt="Public Services">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Public Welfare</div>
+                </div>
+                <div class="card-content">
+                    <h3>Public Services</h3>
+                    <p>Farmers, Election, Electricity, Consumer complaints.</p>
+                    <ul class="helpline-list">
+                        <li><span>Kisan (Farmers)</span> <a href="tel:1551" class="call-btn-small">1551</a></li>
+                        <li><span>Election Help</span> <a href="tel:1950" class="call-btn-small">1950</a></li>
+                        <li><span>Electricity Dept</span> <a href="tel:1912" class="call-btn-small">1912</a></li>
+                        <li><span>Consumer Help</span> <a href="tel:1800114000" class="call-btn-small">1800-11-4000</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 9. Education & Safety -->
+            <div class="card education-card" data-service="Education and Social Safety">
+                <div class="card-image">
+                    <img src="anti ragging.jpeg" alt="Education Safety">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Safety First</div>
+                </div>
+                <div class="card-content">
+                    <h3>Education Safety</h3>
+                    <p>Anti-Ragging helpline for college students.</p>
+                    <p>Ragging refers to any act of physical, mental, or emotional harassment of newcomers in schools,
+                        colleges, or universities.</p>
+                    <div class="card-actions">
+                        <span class="number">1800-11-0031</span>
+                        <a href="tel:1800110031" class="call-btn">Call Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card nearby-card" data-service="Nearby Services">
+                <div class="card-image">
+                    <img src="Map.jpeg" alt="Nearby Services">
+                    <div class="verified-badge"><i class="fas fa-certificate"></i> Local Search</div>
+                </div>
+                <div class="card-content">
+                    <h3>Nearby Help</h3>
+                    <p>Find essential services in your vicinity.</p>
+                    <div class="card-links">
+                        <a href="https://www.google.com/maps/search/hospital+near+me" target="_blank"
+                            class="map-link"><i class="fas fa-hospital"></i> Hospital</a>
+                        <a href="https://www.google.com/maps/search/police+station+near+me" target="_blank"
+                            class="map-link"><i class="fas fa-building"></i> Police</a>
+                        <a href="https://www.google.com/maps/search/pharmacy+near+me" target="_blank"
+                            class="map-link"><i class="fas fa-pills"></i> Pharmacy</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>© This platform provides instant access to emergency services and helplines for public safety.<br>
+            Designed for quick response during critical situations.</p>
+        <p>No login | No tracking | Works instantly | Free to use</p>
+        <p>Developed by Ankit</p>
+        <div class="footer-status">
+            <span id="location-status"><i class="fas fa-compass"></i> Tracking location...</span>
+        </div>
+    </footer>
+
+    <!-- Service Worker Registration -->
+    <script src="script.js"></script>
+</body>
+
+</html>
